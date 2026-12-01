@@ -1,0 +1,45 @@
+{
+ "audio": "radio-condor-huancavelica.aac",
+ "modelo": "small",
+ "duracion": 308.6,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 6.4,
+   "texto": "En todas partes, realizamos spot profesionales para cualquier tipo de negocio o eventos, desde 30 soles.",
+   "confianza": -0.298,
+   "prob_no_voz": 0.089,
+   "sin_voz": false
+  },
+  {
+   "inicio": 6.4,
+   "fin": 13.8,
+   "texto": "Comunícate ahora mismo al celular 9.32.63.66.50",
+   "confianza": -0.298,
+   "prob_no_voz": 0.089,
+   "sin_voz": false
+  },
+  {
+   "inicio": 13.8,
+   "fin": 16.0,
+   "texto": "Producimos lo imaginable tu voz.",
+   "confianza": -0.298,
+   "prob_no_voz": 0.089,
+   "sin_voz": false
+  },
+  {
+   "inicio": 16.0,
+   "fin": 20.0,
+   "texto": "En todas partes, con dos producciones a tu servicio.",
+   "confianza": -0.298,
+   "prob_no_voz": 0.089,
+   "sin_voz": false
+  },
+  {
+   "inicio": 20.0,
+   "fin": 308.6,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  }
+ ]
+}

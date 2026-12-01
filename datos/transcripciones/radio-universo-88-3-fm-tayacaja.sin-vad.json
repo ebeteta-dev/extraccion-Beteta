@@ -1,0 +1,660 @@
+{
+ "audio": "radio-universo-88-3-fm-tayacaja.mp3",
+ "modelo": "small",
+ "vad": false,
+ "duracion": 310.7,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 3.0,
+   "texto": "No puedo al mismo pena, májame.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 4.0,
+   "fin": 10.0,
+   "texto": "Nadie sabe, que me muero.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 11.0,
+   "fin": 15.0,
+   "texto": "Que me estoy muriendo por ti.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 16.0,
+   "fin": 21.0,
+   "texto": "Nadie sabe, que me muero.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 22.0,
+   "fin": 25.0,
+   "texto": "Nadie sabe que me estoy muriendo.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 25.0,
+   "fin": 28.0,
+   "texto": "Que me ahoga el sentimiento.",
+   "confianza": -0.78,
+   "prob_no_voz": 0.312,
+   "sin_voz": false
+  },
+  {
+   "inicio": 28.0,
+   "fin": 31.6,
+   "texto": "El que me arrodilla este dolor",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 31.6,
+   "fin": 34.2,
+   "texto": "Nadie sabe cuánto yo te pienso",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 34.2,
+   "fin": 37.4,
+   "texto": "Cuando lloro en el infierno",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 37.4,
+   "fin": 42.4,
+   "texto": "Nadie se imagina que detrás en mi disfraz",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 42.4,
+   "fin": 44.2,
+   "texto": "No te puedo olvidar",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 44.2,
+   "fin": 45.2,
+   "texto": "Ya no confido",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 45.2,
+   "fin": 47.0,
+   "texto": "Ya que estoy llorando",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 47.0,
+   "fin": 48.4,
+   "texto": "Subiendo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 48.4,
+   "fin": 49.6,
+   "texto": "Muriendo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 49.6,
+   "fin": 50.6,
+   "texto": "Vuelve conmigo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 50.6,
+   "fin": 52.2,
+   "texto": "Ya me estoy cayendo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 52.2,
+   "fin": 53.6,
+   "texto": "Y no te tengo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 53.6,
+   "fin": 54.8,
+   "texto": "A ti conmigo",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 54.8,
+   "fin": 56.0,
+   "texto": "Ya no confido",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 56.0,
+   "fin": 57.6,
+   "texto": "Ya que estoy llorando",
+   "confianza": -0.346,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 57.6,
+   "fin": 62.6,
+   "texto": "Suelto, suelto, suelto, suelto conmigo, que me estoy cayendo",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 62.6,
+   "fin": 65.6,
+   "texto": "Y si no te dejo, me siento perdido",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 65.6,
+   "fin": 69.6,
+   "texto": "Más dosis de buena música en universo",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 69.6,
+   "fin": 73.6,
+   "texto": "Te espera un niño, un niño de macho, cuando soy yo con mi pana",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 73.6,
+   "fin": 76.6,
+   "texto": "Y es que yo tenes cepitos, mira a cual quien te ama",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 76.6,
+   "fin": 81.6,
+   "texto": "Trenes a tanto, por favor, y el que se me rupe por eso",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 81.6,
+   "fin": 84.6,
+   "texto": "Ay mira, yo quiero que tú le metas conmigo, conmigo",
+   "confianza": -0.446,
+   "prob_no_voz": 0.564,
+   "sin_voz": false
+  },
+  {
+   "inicio": 84.6,
+   "fin": 86.5,
+   "texto": "No sabes qué es la",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 86.5,
+   "fin": 90.3,
+   "texto": "Quiero que me ahoga el sentimiento",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 90.3,
+   "fin": 95.3,
+   "texto": "Nadie puede ver que me arrodilla el dolor",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 95.3,
+   "fin": 98.1,
+   "texto": "Nadie sabe cuánto yo te pienso",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 98.1,
+   "fin": 101.1,
+   "texto": "Cuánto lloran el divino",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 101.1,
+   "fin": 106.1,
+   "texto": "Nadie se imagina que detrás de mi braz",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 106.1,
+   "fin": 108.1,
+   "texto": "No te puedo olvidar",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 108.1,
+   "fin": 111.1,
+   "texto": "No te puedo olvidar",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 111.1,
+   "fin": 112.7,
+   "texto": "Esta es tu respuesta",
+   "confianza": -0.509,
+   "prob_no_voz": 0.276,
+   "sin_voz": false
+  },
+  {
+   "inicio": 112.7,
+   "fin": 114.5,
+   "texto": "Yo escucho Radio Universo",
+   "confianza": -0.449,
+   "prob_no_voz": 0.024,
+   "sin_voz": false
+  },
+  {
+   "inicio": 114.5,
+   "fin": 115.7,
+   "texto": "Vive tu música",
+   "confianza": -0.449,
+   "prob_no_voz": 0.024,
+   "sin_voz": false
+  },
+  {
+   "inicio": 115.7,
+   "fin": 125.7,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  },
+  {
+   "inicio": 125.7,
+   "fin": 128.7,
+   "texto": "Un poco tiempo",
+   "confianza": -0.449,
+   "prob_no_voz": 0.024,
+   "sin_voz": false
+  },
+  {
+   "inicio": 128.7,
+   "fin": 133.7,
+   "texto": "Te adueñaste de todo mi pensamiento",
+   "confianza": -0.449,
+   "prob_no_voz": 0.024,
+   "sin_voz": false
+  },
+  {
+   "inicio": 133.7,
+   "fin": 139.7,
+   "texto": "Cómo te pico en una canción lo que siento",
+   "confianza": -0.449,
+   "prob_no_voz": 0.024,
+   "sin_voz": false
+  },
+  {
+   "inicio": 139.7,
+   "fin": 147.7,
+   "texto": "Ese primer beso fue como un salido de un cuento del que nunca despierto",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 147.7,
+   "fin": 151.7,
+   "texto": "Y pa' que quiero despertar",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 151.7,
+   "fin": 154.7,
+   "texto": "Si contigo comenzé a soltar",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 154.7,
+   "fin": 159.7,
+   "texto": "Voy como el primer día, no por ti va a enamorar",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 159.7,
+   "fin": 162.7,
+   "texto": "Y hace un millón de años",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 162.7,
+   "fin": 165.7,
+   "texto": "Sé que también fuiste tú",
+   "confianza": -0.272,
+   "prob_no_voz": 0.183,
+   "sin_voz": false
+  },
+  {
+   "inicio": 165.7,
+   "fin": 169.7,
+   "texto": "Tengo algo nuevo que contar",
+   "confianza": -0.405,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 169.7,
+   "fin": 174.7,
+   "texto": "Hoy me hice un tacto que dices ahora tú y yo",
+   "confianza": -0.405,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 174.7,
+   "fin": 180.7,
+   "texto": "No importa lo que pase siempre, tú y yo",
+   "confianza": -0.405,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 180.7,
+   "fin": 185.7,
+   "texto": "Y si se acaba el mundo, quedaremos tú y yo",
+   "confianza": -0.405,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 185.7,
+   "fin": 191.7,
+   "texto": "En la multidad, pero a mí me estamos juntos",
+   "confianza": -0.405,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 191.7,
+   "fin": 200.7,
+   "texto": "Te vi, y un bolero de amor solo dentro de mí",
+   "confianza": -0.341,
+   "prob_no_voz": 0.834,
+   "sin_voz": false
+  },
+  {
+   "inicio": 200.7,
+   "fin": 204.7,
+   "texto": "Me robaste el momento que puedo decir",
+   "confianza": -0.341,
+   "prob_no_voz": 0.834,
+   "sin_voz": false
+  },
+  {
+   "inicio": 204.7,
+   "fin": 209.7,
+   "texto": "Si desde que somos tes, la vida suena como esta canción",
+   "confianza": -0.341,
+   "prob_no_voz": 0.834,
+   "sin_voz": false
+  },
+  {
+   "inicio": 209.7,
+   "fin": 215.7,
+   "texto": "Te dedico cada tardecer y desde que te encontré",
+   "confianza": -0.341,
+   "prob_no_voz": 0.834,
+   "sin_voz": false
+  },
+  {
+   "inicio": 215.7,
+   "fin": 218.7,
+   "texto": "Y pa' que quiero despertar",
+   "confianza": -0.341,
+   "prob_no_voz": 0.834,
+   "sin_voz": false
+  },
+  {
+   "inicio": 218.7,
+   "fin": 220.7,
+   "texto": "Si contigo comienzo ya",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 220.7,
+   "fin": 223.7,
+   "texto": "Hoy como un primer día",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 223.7,
+   "fin": 226.7,
+   "texto": "No volvimos a enamorar",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 226.7,
+   "fin": 229.7,
+   "texto": "Es un millón de años",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 229.7,
+   "fin": 232.7,
+   "texto": "Sé que también fuiste tú",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 232.7,
+   "fin": 235.7,
+   "texto": "Tengo algo nuevo que gusta",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 235.7,
+   "fin": 238.7,
+   "texto": "Hoy me hice un tattoo",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 238.7,
+   "fin": 241.7,
+   "texto": "Que dices a lo tuyo",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 241.7,
+   "fin": 244.7,
+   "texto": "Me importan lo que pase",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 244.7,
+   "fin": 247.7,
+   "texto": "Siempre fuimos tuyo",
+   "confianza": -0.342,
+   "prob_no_voz": 0.555,
+   "sin_voz": false
+  },
+  {
+   "inicio": 247.7,
+   "fin": 252.7,
+   "texto": "Y si se acaba el mundo que daremos de oro",
+   "confianza": -0.597,
+   "prob_no_voz": 0.4,
+   "sin_voz": false
+  },
+  {
+   "inicio": 252.7,
+   "fin": 258.7,
+   "texto": "El amor verdadero, mi mente, muy duro",
+   "confianza": -0.597,
+   "prob_no_voz": 0.4,
+   "sin_voz": false
+  },
+  {
+   "inicio": 258.7,
+   "fin": 263.7,
+   "texto": "No te sientas tu difícil, solo tuyo",
+   "confianza": -0.597,
+   "prob_no_voz": 0.4,
+   "sin_voz": false
+  },
+  {
+   "inicio": 263.7,
+   "fin": 268.7,
+   "texto": "Lo importante que pases, siempre fue muy duro",
+   "confianza": -0.597,
+   "prob_no_voz": 0.4,
+   "sin_voz": false
+  },
+  {
+   "inicio": 268.7,
+   "fin": 274.7,
+   "texto": "Y si se acaba el mundo que daremos de oro",
+   "confianza": -0.597,
+   "prob_no_voz": 0.4,
+   "sin_voz": false
+  },
+  {
+   "inicio": 274.7,
+   "fin": 279.7,
+   "texto": "En la muerte tatero, mi mente no tío",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 279.7,
+   "fin": 285.7,
+   "texto": "Por mesión capturado",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 285.7,
+   "fin": 287.7,
+   "texto": "Todo el vagín responde",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 287.7,
+   "fin": 289.7,
+   "texto": "Yo escucho radio universo",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 289.7,
+   "fin": 292.7,
+   "texto": "Tío, tío",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 292.7,
+   "fin": 299.7,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  },
+  {
+   "inicio": 299.7,
+   "fin": 303.7,
+   "texto": "Tengo algo nuevo que contar",
+   "confianza": -0.7,
+   "prob_no_voz": 0.314,
+   "sin_voz": false
+  },
+  {
+   "inicio": 304.7,
+   "fin": 310.7,
+   "texto": "¡Suscríbete!",
+   "confianza": -0.971,
+   "prob_no_voz": 0.684,
+   "sin_voz": false
+  }
+ ]
+}

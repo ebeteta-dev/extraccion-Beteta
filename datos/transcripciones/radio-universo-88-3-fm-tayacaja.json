@@ -1,0 +1,13 @@
+{
+ "audio": "radio-universo-88-3-fm-tayacaja.mp3",
+ "modelo": "small",
+ "duracion": 310.7,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 310.7,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  }
+ ]
+}

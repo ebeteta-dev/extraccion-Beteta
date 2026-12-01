@@ -1,0 +1,152 @@
+{
+ "audio": "radio-condor-huancavelica.aac",
+ "modelo": "small",
+ "vad": false,
+ "duracion": 308.6,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 6.4,
+   "texto": "En todas partes realizamos spot profesionales para cualquier tipo de negocio o eventos desde 30 soles",
+   "confianza": -0.295,
+   "prob_no_voz": 0.214,
+   "sin_voz": false
+  },
+  {
+   "inicio": 6.4,
+   "fin": 13.8,
+   "texto": "Comunícate ahora mismo al celular 9.32.63.66.50",
+   "confianza": -0.295,
+   "prob_no_voz": 0.214,
+   "sin_voz": false
+  },
+  {
+   "inicio": 13.8,
+   "fin": 16.0,
+   "texto": "Producimos lo imaginable tu voz",
+   "confianza": -0.295,
+   "prob_no_voz": 0.214,
+   "sin_voz": false
+  },
+  {
+   "inicio": 16.0,
+   "fin": 20.0,
+   "texto": "En todas partes con dos producciones a tu servicio",
+   "confianza": -0.295,
+   "prob_no_voz": 0.214,
+   "sin_voz": false
+  },
+  {
+   "inicio": 20.0,
+   "fin": 120.0,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  },
+  {
+   "inicio": 120.0,
+   "fin": 123.0,
+   "texto": "a playing over I should cross the forest",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 123.0,
+   "fin": 127.0,
+   "texto": "monkey business on a sunny afternoon",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 127.0,
+   "fin": 131.0,
+   "texto": "gentle light, I'm leaning in the open",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 131.0,
+   "fin": 136.0,
+   "texto": "maybe a beat that carries on",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 136.0,
+   "fin": 139.0,
+   "texto": "burning bright, I put a blusher",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 139.0,
+   "fin": 142.0,
+   "texto": "sooner to the sky, I say I wonder",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 142.0,
+   "fin": 145.0,
+   "texto": "does the message get to you",
+   "confianza": -0.621,
+   "prob_no_voz": 0.842,
+   "sin_voz": false
+  },
+  {
+   "inicio": 145.0,
+   "fin": 210.0,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  },
+  {
+   "inicio": 210.0,
+   "fin": 220.0,
+   "texto": "Música",
+   "confianza": -0.819,
+   "prob_no_voz": 0.924,
+   "sin_voz": false
+  },
+  {
+   "inicio": 220.0,
+   "fin": 230.0,
+   "texto": "Música",
+   "confianza": -0.819,
+   "prob_no_voz": 0.924,
+   "sin_voz": false
+  },
+  {
+   "inicio": 230.0,
+   "fin": 239.0,
+   "texto": "Música",
+   "confianza": -0.819,
+   "prob_no_voz": 0.924,
+   "sin_voz": false
+  },
+  {
+   "inicio": 239.0,
+   "fin": 299.0,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  },
+  {
+   "inicio": 299.0,
+   "fin": 301.0,
+   "texto": "Subtítulos realizados por la comunidad de Amara.org",
+   "confianza": -0.68,
+   "prob_no_voz": 0.866,
+   "sin_voz": false
+  },
+  {
+   "inicio": 301.0,
+   "fin": 308.6,
+   "texto": "[sin voz]",
+   "sin_voz": true
+  }
+ ]
+}
